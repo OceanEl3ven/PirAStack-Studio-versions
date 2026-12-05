@@ -1,0 +1,11 @@
+{
+  "version": "0.162.0",
+  "notes": "La 0.162 : deux écrans de plus refaits avec les mêmes pièces que les autres. ⚖️ Ton suivi de poids (Organisation › Suivi de poids) : ton tableau de bord avec tes chiffres en tuiles, ton chemin en barre, la période de ta courbe en un groupe, tes paliers en lignes avec leur pastille, et « 🎯 Toi et ton objectif » ; ton journal des pesées avec « ＋ Une pesée » en haut, puis un tableau où chaque pesée s'écrit sur place, tes mensurations du jour sous leur pesée, et au téléphone une carte par pesée. Ta courbe, ton premier parcours, tes entraînements, tes calories et tes photos ne changent pas ; « je pèse 82,4 » à la voix marche toujours, et ta pesée ne te donne ses XP qu'une fois par jour. 📄 Tes Pages (Idées › Pages) : la colonne avec « 📄 Tes pages » et leur nombre, ta recherche et son ✕, chaque page avec ★, ▸ et +, tes sections et leurs boutons ; tes pages s'ouvrent aussi au clavier ; la tête d'une page avec ses boutons, et « 🗑 Supprimer la page » à sa place, au bout, derrière un trait. L'éditeur de tes pages ne change pas. Rien n'a changé de place, aucun bouton n'a changé de mot. Sur chaque écran, un seul « ↔ Avant / Après » remet l'écran d'avant d'un clic : celui du poids est au bout de la ligne des onglets de l'Organisation (il remet toute l'Organisation, comme sur ta to-do), celui des Pages en haut de leur colonne ; chaque écran a aussi sa ligne dans Réglages › 🎨 Affichage.",
+  "pub_date": "2026-12-05T08:12:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkhTUDdEZzZ5NFZKRC8vTklib0VRK0xiQ0tFcUxDT1hFWWRVUXo1bUYvRUl5eTVtUjZ4QnBjckpTRjhlQkNtSW1yeGRiOHpYS1ZoK1VsNzRBWU1qK3NPSHBIMkZkZ1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3NjA0CWZpbGU6UGlyQVN0YWNrIFN0dWRpb18wLjE2Mi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2Mi4wCnRJY0dYOG13cndLcE4za2Y2cUV1Z25GaDN3cTQ0WU01NFhsVHRXUzI3ZzRjSWxVeEtSYnRNMmwvdEhRYUhnbUJLcVc4SWZ1K0JYeUxsMGUxQnFkOURnPT0K",
+      "url": "https://raw.githubusercontent.com/OceanEl3ven/PirAStack-Studio-versions/main/PirAStack-Studio_0.162.0_x64-setup.exe"
+    }
+  }
+}
