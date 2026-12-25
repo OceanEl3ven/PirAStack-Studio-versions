@@ -1,11 +1,11 @@
 {
-  "version": "0.180.0",
-  "notes": "🛟 Un Studio plus solide\n- S'il ne s'ouvre pas, une page de secours te propose de réessayer, de chercher une mise à jour ou de revenir à une version d'avant.\n- 🚪 Il te prévient si tu le fermes pendant un export, un téléchargement ou une installation.\n- 📡 Pendant un live, Ctrl+Z n'efface plus un moment marqué.\n\n✂️ L'Éditeur\n- 💡 Une idée ou une note dictée ne touche plus à ton montage, même avec « supprime » ou « coupe » dedans.\n- ↶ « Studio, annule » retire le travail d'un bouton « ✨ Sur demande », ou une version 9:16, et garde tes retouches.\n- 🕘 Dans l'historique, un clic ne défait plus ce que tu as fait ailleurs dans le Studio.\n\n🗂️ Ton organisation et tes agents\n- ⏱️ « Ce qui travaille sans toi » (🤖 Agents, sous « 🩺 Tes agents, pour de vrai ») : tout ce que le Studio fait seul, et un bouton pour tout mettre en pause.\n- 💶 Tes plafonds en euros arrêtent tous tes agents.\n- ⏰ Tes retards se disent en tête de « 📅 Ta journée ».\n- 📝 Ouvrir une autre fiche garde ce que tu venais de taper.\n",
-  "pub_date": "2026-12-25T04:40:46Z",
+  "version": "0.181.0",
+  "notes": "🌌 L'ambiance de tes télés\n- 🎨 Choisis un seul fond pour l'animation avec l'heure : il ne change plus tout seul. C'est dans 📺 TV › 🎨 Son accueil › 🌌 L'ambiance.\n- 🌙 Ta télé peut passer en veille douce après 5 minutes à 2 heures d'ambiance. Une touche annule, et jamais pendant ton live.\n- 🔁 Ce que tu choisis sur la télé revient dans le Studio.\n- 🔗 « Le même décor » partage le fond, mais chaque télé garde sa propre veille.\n- 🗣️ À la voix : « endors les télés après 15 minutes d'ambiance ».\n",
+  "pub_date": "2026-12-25T15:40:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkhTUDdEZzZ5NGQ3U2N6Q3YwSE02bVNCTm16dmNyZGJmN1NkVDRoUmQva25Cb0M3MDcxallZd0cxZU9XTWl2WFk0OWFpU0VTSFdQZDNFYU83M1IxVzJFVHNNUHY2OEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTczMjI3CWZpbGU6UGlyQVN0YWNrIFN0dWRpb18wLjE4MC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4MC4wCjBLWkhaR1V5WDhZUU15alBINVJmVjVxOTlGY21naXBYS2dJUDlRSmZCUGpOc1BpUmxyMTVTSm1YQkppVGd2M3NyNUFHZkFVdzdOdU9ndWY4WStLS0RnPT0K",
-      "url": "https://raw.githubusercontent.com/OceanEl3ven/PirAStack-Studio-versions/main/PirAStack-Studio_0.180.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkhTUDdEZzZ5NFloZExqcWZrWkZRc2RKUDlHU1Z2OElHQmhuMllXRHkybWU1aW9yRFJrWkVjWjBic21EUGtEREJJSlZpMHA3WG1adGNZd1lybXM2WXU1SXJoR1dPbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEyODg1CWZpbGU6UGlyQVN0YWNrIFN0dWRpb18wLjE4MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4MS4wCm11R0pKMUdSWlRIeCtMbCt6OHhPTE54eUlDUmJWckE4UVJ4UldRcWM4RDZwMEtrVTZ5RU5Oc1JxMW1VVWtxV0xGY0sxQ1c4WVovUWw0cnd5bmxJbENnPT0K",
+      "url": "https://raw.githubusercontent.com/OceanEl3ven/PirAStack-Studio-versions/main/PirAStack-Studio_0.181.0_x64-setup.exe"
     }
   }
 }
