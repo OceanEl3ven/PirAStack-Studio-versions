@@ -1,11 +1,11 @@
 {
-  "version": "0.182.0",
-  "notes": "🎬 Les alertes de ta télé en plein écran\n- 🔠 Le nom du spectateur en très grand, au centre de l'écran, jamais étiré. C'est dans 📺 TV › 🎬 Le live › 🎉 Les alertes, avec un bouton pour essayer chacune.\n- 🎨 Douze décors animés : un par réseau pour les follows, puis l'abonnement, le réabonnement, les subs offerts, les bits, le don, le don de 100 € et plus, et le raid.\n- 🌧️ Tu préfères celles d'avant ? « La carte » les remet, aussi à la voix : « remets les alertes en carte ».\n- ↩️ Une récompense remboursée par un modo arrête seulement son effet, et la télé n'affiche plus de texte bizarre.\n- 🟢 Les Kicks s'affichent bien en Kicks.\n- 📦 La mise à jour pèse 24 Mo, à cause des vidéos. Tes télés n'ont rien à installer.\n",
-  "pub_date": "2026-12-25T22:38:33Z",
+  "version": "0.183.0",
+  "notes": "📣 Tes appels à l'action en grand, et un Studio allégé\n- 📣 « Abonne-toi », « Suis-moi »… occupent toute la télé du décor, en très grand, avec le vrai logo du réseau qui tourne en 3D derrière. C'est dans 📺 TV › 🎬 Le live › 📣 Tes appels.\n- ↩️ Pour revenir à ceux d'avant : « Au milieu de la scène », ou à la voix « remets mes appels dans la scène ».\n- 🎵 La musique affichée sur la télé peut venir de YouTube dans ton navigateur (à cocher).\n- 🧹 Les 40 anciens écrans que tu as triés sont partis du Studio. Ce que tu vois ne change pas.\n- 🎨 Les trois boutons en double de Création sont partis. « 📊 Noter mes titres » est maintenant sous tes titres à tester.\n- ⌨️ Avec le clavier en télécommande, la flèche → sur un onglet ne part plus à la télé.\n",
+  "pub_date": "2026-12-26T00:56:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkhTUDdEZzZ5NGQzUnlYUE1WNTU0eXdFWkgzWHBWamVLZzVsUFhkQnIwczFpRlNGaUpxY2VxT2FCRDlJZUpQQWYySFZSU3pLNEVNV1BCQlE5NU5iME1zMGdnOXNtaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3ODEwCWZpbGU6UGlyQVN0YWNrIFN0dWRpb18wLjE4Mi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4Mi4wCml2TzY0N3BSSG82YnoxL2J3QTdUeEl5U3ZKMlJtZ1ZGWFZ0VFpXRmJSR0Zma2NrOTh1YitEaE9WUVJWb0lVWGFTMjRMNkFWZkNneXAycUVuK1FiQ0FBPT0K",
-      "url": "https://raw.githubusercontent.com/OceanEl3ven/PirAStack-Studio-versions/main/PirAStack-Studio_0.182.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkhTUDdEZzZ5NGNNSVdXcXlweEs4VlR2aXY4OGl2SkE3WUF2R0lPb3N3OFdUTnExb3dURHpIdENQU1NBZjZxRndPMTZySnRSL2tsYlk4RTdZMzl0TlN5d3d5Sm5FaXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ2MTkwCWZpbGU6UGlyQVN0YWNrIFN0dWRpb18wLjE4My4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4My4wCnpMMXRoUzBxYlpnYmlab3dDL1JJRzQ2cWNXWVN2TjZscTNSdWRUekg0T2ZCY3VUaXJkSjVOV0hBRjRmb2l0UkJRTWQ5aEEwSkVBYml6MHRtNGZoR0FBPT0K",
+      "url": "https://raw.githubusercontent.com/OceanEl3ven/PirAStack-Studio-versions/main/PirAStack-Studio_0.183.0_x64-setup.exe"
     }
   }
 }
